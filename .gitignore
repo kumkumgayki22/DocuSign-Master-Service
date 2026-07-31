@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+
+# Build Output
+dist/
+
+# Environment & Secrets
+.env
+*.env.local
+*.key
+*.pem
+config/*.key
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+__pycache__/
+*.__pyc
+.venv/
+*.egg-info/
